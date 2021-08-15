@@ -20,7 +20,7 @@ _This is very simple and easy, download the [Module](https://www.roblox.com/libr
  local plr = game.Players.LocalPlayer;
  local char = plr.Character or plr.CharacterAdded:Wait();
 ```
-__Cool! Now we've created our Variables, now to actually enable the Anti-Cheat!__
+__Cool! Now we've created our Variables!__
 
 **Step 3: Enabling the Anti-Cheat**
 
