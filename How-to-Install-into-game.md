@@ -43,4 +43,4 @@ __Cool! Now we've created our Variables, now to actually enable the Anti-Cheat!_
  CAC.flyAC(true,200,char);
 ```
 
-__More info on what the Paramaters are in our API References!__
+__More info on what the Paramaters are in our__ [API Reference](https://github.com/CAC-Development/CAC/wiki/API-Reference)!
