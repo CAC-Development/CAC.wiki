@@ -1,6 +1,5 @@
-**How to Install into game**
+# How to install into game
 
-***
 _This is very simple and easy, download the Module and import it into the game, the module itself goes into the ReplicatedStorage._
 
 
