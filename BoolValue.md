@@ -6,4 +6,4 @@ __A value that accepts True or False__
 
 | Name | Type | Description |
 | --- | --- | --- |
-| `True or False` | `BoolValue` | __Reads if the Value is True or False.__
+| `True or False` | `BoolValue` | __Reads if the Value is True or False.__ |
