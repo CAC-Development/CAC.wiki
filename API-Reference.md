@@ -1,6 +1,4 @@
-**Fly Anti-Cheat**
-
-***
+# Fly Anti-Cheat
 
 _Enabling this feature will detect if a Player in the server reaches past a specific height and ban the User from the game._
 
@@ -17,6 +15,10 @@ _Enabling this feature will detect if a Player in the server reaches past a spec
 | `Character` | `Object` | __The character object that which will be passed to the AC.__ |
 
 
+# SpeedAnti-Cheat
+
+_Enabling this feature will detect if a Player in the server reaches past a specific speed and ban the User from the game._
+
 # Properties for SpeedAC
 
 ```lua
@@ -29,6 +31,9 @@ CAC.SpeedAC();
 | `Speed` | [IntValue](https://github.com/CAC-Development/CAC/wiki/IntValue) | __The speed that the AC will use for detecting if the Player passes.__ |
 | `Character` | `Object` | __The character object that which will be passed to the AC.__ |
 
+# Jump Anti-Cheat
+
+_Enabling this feature will detect if a Player in the server reaches past a specific height and ban the User from the game._
 
 # Properties for JumpAC
 
@@ -42,6 +47,9 @@ CAC.JumpAC();
 | `Jump` | [IntValue](https://github.com/CAC-Development/CAC/wiki/IntValue) | __The height that the AC will use for detecting if the Player passes.__ |
 | `Character` | `Object` | __The character object that which will be passed to the AC.__ |
 
+# Teleport Anti-Cheat
+
+_Enabling this feature will detect if a Player in the server had a large increment in its X,Y,Z HumanoidRootPart Position._
 
 # Properties for TeleportAC
 
