@@ -6,4 +6,4 @@ CAC (Cloud Anti-Cheat) is a open source ROBLOX Anti-Cheat system free for everyo
 ***
 **CAC DOCUMENTATION**
 
-CAC has it's own Official Documentation to show you how to directly use it, please visit it's documentation for more information!
+CAC has it's own Official Documentation to show you how to directly use it, please visit it's documentation for more information! [How to install into game](https://github.com/CAC-Development/CAC/wiki/How-to-Install-into-game)
