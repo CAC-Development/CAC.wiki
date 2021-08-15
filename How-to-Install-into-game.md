@@ -17,7 +17,8 @@ _This is very simple and easy, download the Module and import it into the game, 
 
 ```lua
  local CAC = require(game.ReplicatedStorage.CACModule);
- local char = game.Players:GetCharacterFromPlayer(game.Players.LocalPlayer);
+ local plr = game.Players.LocalPlayer;
+ local char = plr.Character or plr.CharacterAdded:Wait();
 ```
 __Cool! Now we've created our Variables, now to actually enable the Anti-Cheat!__
 
@@ -27,7 +28,8 @@ __Cool! Now we've created our Variables, now to actually enable the Anti-Cheat!_
 
 ```lua
  local CAC = require(game.ReplicatedStorage.CACModule);
- local char = game.Players:GetCharacterFromPlayer(game.Players.LocalPlayer);
+ local plr = game.Players.LocalPlayer;
+ local char = plr.Character or plr.CharacterAdded:Wait();
  
  CAC.Enabled(true);
 ```
@@ -36,7 +38,8 @@ __Cool! Now we've created our Variables, now to actually enable the Anti-Cheat!_
 
 ```lua
  local CAC = require(game.ReplicatedStorage.CACModule);
- local char = game.Players:GetCharacterFromPlayer(game.Players.LocalPlayer);
+ local plr = game.Players.LocalPlayer;
+ local char = plr.Character or plr.CharacterAdded:Wait();
 
  CAC.Enabled(true);
  CAC.flyAC(true,200,char);
