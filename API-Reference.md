@@ -13,7 +13,7 @@ _Whitelisting a User prevents the Anti-Cheat from banning them._
 | `Enable` | [BoolValue](https://github.com/CAC-Development/CAC/wiki/BoolValue) | __To enable the Whitelist Feature.__ |
 | `User` | [StringValue](https://github.com/CAC-Development/CAC/wiki/StringValue) | __The name of the User that will be whitelisted.__ |
 
-
+__This documentation on [Whitelists](https://github.com/CAC-Development/CAC/wiki/How-to-add-Whitelists) may help you on how to implement it.__
 
 # Fly Anti-Cheat
 
