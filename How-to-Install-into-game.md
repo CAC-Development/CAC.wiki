@@ -1,6 +1,6 @@
 # How to install into game
 
-_This is very simple and easy, download the Module and import it into the game, the module itself goes into the ReplicatedStorage._
+_This is very simple and easy, download the [Module](https://www.roblox.com/library/7259589664/CACModule) and import it into the game, the [Module](https://www.roblox.com/library/7259589664/CACModule) itself goes into the ReplicatedStorage._
 
 
 
