@@ -1,3 +1,20 @@
+# Whitelist User
+
+_Whitelisting a User prevents the Anti-Cheat from banning them._
+
+# Properties for Whitelist
+
+```lua
+ CAC.Whitelist();
+```
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `Enable` | [BoolValue](https://github.com/CAC-Development/CAC/wiki/BoolValue) | __To enable the Whitelist Feature.__ |
+| `User` | [StringValue](https://github.com/CAC-Development/CAC/wiki/StringValue) | __The name of the User that will be whitelisted.__ |
+
+
+
 # Fly Anti-Cheat
 
 _Enabling this feature will detect if a Player in the server reaches past a specific height and ban the User from the game._
